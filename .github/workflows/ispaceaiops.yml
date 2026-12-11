@@ -29,7 +29,7 @@ jobs:
       - run: npm run build
         working-directory: frontend
         env:
-          VITE_BASE: /YOUR-REPOSITORY/
+          VITE_BASE: /srinivasbangaru31/ispaceaiops
       - uses: actions/upload-pages-artifact@v3
         with:
           path: frontend/dist
