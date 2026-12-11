@@ -1,0 +1,12 @@
+.env
+.local/
+.venv/
+.models/
+.tmp/whisper-*.wav
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+__pycache__/
+*.pyc
+logs/
+data/reports/
